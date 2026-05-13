@@ -270,7 +270,7 @@ st.markdown("<br><br>", unsafe_allow_html=True)
 st.markdown(
     """
     <div style='text-align: center; color: #64748b; font-size: 0.9rem;'>
-        &copy; 2024 PT SATUID. System Engineered with ❤️ by Irkham.
+        &copy; 2026 PT SATUID. System Engineered with ❤️ by Irkham.
     </div>
     """, 
     unsafe_allow_html=True
