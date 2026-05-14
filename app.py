@@ -134,7 +134,7 @@ with st.sidebar:
     
     st.markdown("---")
     st.markdown("### 📄 Format File CSV/Excel")
-    st.info("Pastikan file Anda memiliki kolom bernama 'resi' (huruf kecil semua).")
+    st.info("Pastikan file Anda memiliki kolom bernama 'resi dan kode ' (huruf kecil semua).")
     st.code("resi\nJT1234567890\nJT0987654321")
     
     uploaded_file = st.file_uploader("📁 Upload Data Resi", type=["xlsx", "csv"])
